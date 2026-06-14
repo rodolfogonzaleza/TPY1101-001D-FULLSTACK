@@ -139,7 +139,6 @@ Al finalizar la evaluación deberán entregar:
 * URL del repositorio GitHub (Fork).
 * Nombre de la rama utilizada.
 * Nombre de los integrantes de la dupla.
-* adjuntar Archivo .ZIP de la rama creada
 
 * Evidencia fotográfica de:
 
@@ -163,7 +162,6 @@ El proyecto desarrollado deberá incluir un README propio con:
 * Ejecución del frontend.
 * Ejecución del backend.
 * Configuración de la base de datos.
-* Script de creación de tablas (si corresponde).
 * Credenciales de prueba.
 * Integrantes de la dupla.
 
